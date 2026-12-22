@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Puffy Smoke Trails</string>
+    <string name="brand_edition_badge">EST. 2018 · 8TH EDITION</string>
+    <string name="hero_headline">IGNITE\nTHE TRAIL</string>
+    <string name="hero_subheadline">Artisanal brass hookahs, botanical shisha blends, and iridescent cloud craft — tailored to your jurisdiction.</string>
+    <string name="cta_explore_flavors">Explore Flavors</string>
+    <string name="cta_build_setup">Build Your Setup</string>
+    <string name="warning_india_short">COTPA: Tobacco &amp; hookah use is injurious to health. Vapes banned in India (PECA 2019).</string>
+    <string name="warning_intl_short">WARNING: Contains nicotine. Nicotine is an addictive chemical. Adults 21+ only.</string>
+    <string name="warning_india_full">STATUTORY WARNING (COTPA / PECA 2019): Electronic cigarettes, disposable vapes, pod systems, and e-hookahs are strictly prohibited in India and are completely removed from this storefront. Tobacco &amp; hookah smoking is injurious to health. Strict 21+ verification required.</string>
+    <string name="warning_intl_full">WARNING: Select products on this international storefront contain nicotine. Nicotine is an addictive chemical. For legal-age adults (21+) only. Verify local import regulations before ordering.</string>
+    <string name="age_gate_title">21+ VERIFICATION\n&amp; REGION GATE</string>
+    <string name="age_gate_subtitle">Select your jurisdiction so Puffy Smoke Trails can strictly enforce local compliance before you enter.</string>
+    <string name="region_india_title">India Store</string>
+    <string name="region_india_desc">Traditional hookahs, charcoals &amp; herbal blends only. Vapes purged (PECA 2019).</string>
+    <string name="region_intl_title">International Store</string>
+    <string name="region_intl_desc">Global catalog: hookahs, shisha, disposable vapes &amp; pods (UAE / UK / EU / USA).</string>
+    <string name="age_checkbox_label">I confirm I am 21 years of age or older (legal smoking age in my jurisdiction).</string>
+    <string name="age_gate_enter">Enter Experience</string>
+    <string name="age_gate_exit">Under 21 · Exit</string>
+    <string name="age_gate_blocked_msg">Access restricted. You must be 21+ to browse Puffy Smoke Trails.</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_flavors">Flavors</string>
+    <string name="nav_mixology">Mixology</string>
+    <string name="nav_stories">Stories</string>
+    <string name="search_flavors_hint">Search blends, hookahs, notes…</string>
+    <string name="mixology_section_title">AI MIXOLOGY\n&amp; SETUP CONCIERGE</string>
+    <string name="mixology_section_subtitle">Dial in your mood, cloud intensity, and session style to generate a custom compliant pairing.</string>
+    <string name="stories_section_title">TRAIL STORIES\n&amp; COMMUNITY WALL</string>
+    <string name="stories_section_subtitle">Lounge spotlights, signature bowl mixes, and notes from the 8th edition community.</string>
+    <string name="leave_your_mark">Leave Your Mark</string>
+    <string name="cart_title">Your Cloud Bag</string>
+    <string name="cart_empty_title">Your bag is serene &amp; empty</string>
+    <string name="cart_empty_subtitle">Add a luxury hookah, herbal blend, or curated mixology pairing to start your trail.</string>
+    <string name="checkout_button">Pre-Checkout Compliance</string>
+    <string name="confirm_order_button">Place Order</string>
+    <string name="peca_block_title">Shipping Blocked · PECA 2019</string>
+    <string name="peca_block_body">Electronic cigarettes and vape devices cannot be shipped to Indian pincodes. Remove restricted items to proceed with your compliant hookah order.</string>
+</resources>

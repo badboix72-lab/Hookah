@@ -1,0 +1,6 @@
+{
+  "name": "Puffy Smoke Trails",
+  "description": "Luxury hookah, herbal shisha flavor, and jurisdiction-aware international vape lifestyle showcase with interactive mixology concierge and trail stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
